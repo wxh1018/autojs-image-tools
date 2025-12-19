@@ -1,0 +1,14 @@
+{
+  "name": "HeroScannerPro",
+  "version": "1.0.0",
+  "main": "main.js",
+  "ignore": [
+    "build",
+    "backup",
+    "HSV.js"
+  ],
+  "packageName": "com.antigravity.heroscanner",
+  "optimization": {
+    "unusedResources": true
+  }
+}
